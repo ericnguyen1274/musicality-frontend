@@ -1,24 +1,19 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import { BrowserRouter as Router, Routes, Route, Navigate } from "react-router-dom";
+import AuthForm from "./pages/AuthForm"; // Import file mới gom login/signup
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <Routes>
+        {/* Use AuthForm for login and signup */}
+        <Route path="/signup" element={<AuthForm mode="signup" />} />
+        <Route path="/login" element={<AuthForm mode="login" />} />
+
+        {/* Redirect to signup */}
+        <Route path="*" element={<Navigate to="/signup" />} />
+      </Routes>
+    </Router>
   );
 }
 
