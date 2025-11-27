@@ -1,0 +1,147 @@
+.uploaded-downloaded-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #1a1a1a;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  color: #ffffff;
+}
+
+.upload-title {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #ffffff;
+}
+
+.upload-section {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.upload-btn {
+  background-color: #4f46e5;
+  color: #ffffff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.upload-btn:hover:not(:disabled) {
+  background-color: #3730a3;
+}
+
+.upload-btn:disabled {
+  background-color: #6b7280;
+  cursor: not-allowed;
+}
+
+.upload-info {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #9ca3af;
+}
+
+.files-list {
+  margin-top: 30px;
+}
+
+.no-files {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #6b7280;
+  font-style: italic;
+}
+
+.file-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background-color: #2d2d2d;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.file-item:hover {
+  background-color: #3d3d3d;
+}
+
+.file-info {
+  flex-grow: 1;
+}
+
+.file-name {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 5px;
+  color: #ffffff;
+}
+
+.file-size {
+  font-size: 0.9rem;
+  color: #9ca3af;
+}
+
+.file-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.play-btn, .delete-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.play-btn {
+  color: #10b981;
+}
+
+.play-btn:hover {
+  background-color: #065f46;
+  color: #ffffff;
+}
+
+.play-btn.playing {
+  color: #ef4444;
+}
+
+.delete-btn {
+  color: #ef4444;
+}
+
+.delete-btn:hover {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .uploaded-downloaded-container {
+    padding: 15px;
+  }
+
+  .upload-title {
+    font-size: 1.5rem;
+  }
+
+  .file-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .file-actions {
+    align-self: flex-end;
+    margin-top: 10px;
+  }
+}

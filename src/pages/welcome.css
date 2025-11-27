@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&family=Bebas+Neue&display=swap');
+
+.auth-section {
+  background: linear-gradient(135deg, #1f1c2c, #800080, #FFD700);
+  color: #fff;
+  text-shadow: 0 0 10px #ff00ff, 0 0 20px #FFD700, 0 0 30px #800080;
+}
+
+/* Neon glow animation */
+@keyframes neonGlow {
+  0%, 100% {
+    text-shadow:
+      0 0 10px #ff00ff,
+      0 0 20px #ff00ff,
+      0 0 40px #ff00ff,
+      0 0 80px #FFD700;
+    color: #ff00ff;
+  }
+  50% {
+    text-shadow:
+      0 0 15px #FFD700,
+      0 0 30px #FFD700,
+      0 0 60px #FFD700;
+    color: #FFD700;
+  }
+}
+
+/* Layout chính */
+.register {
+  display: flex;
+  min-height: 100vh;
+  background: #0f0f0f;
+}
+
+.col-1 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* căn giữa dọc */
+  align-items: center; /* căn giữa ngang */
+  text-align: center;
+  padding: 50px;
+  background: linear-gradient(135deg, #1f1c2c, #800080, #FFD700);
+  box-shadow: inset 0 0 50px rgba(255,215,0,0.3), 0 0 20px rgba(128,0,128,0.5);
+}
+
+/* Tiêu đề hip-hop vibe */
+.col-1 h2 {
+  font-family: 'Bebas Neue', 'Russo One', sans-serif;
+  font-size: 4rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #ff00ff;
+  animation: neonGlow 2s infinite alternate;
+  margin-bottom: 15px;
+}
+
+/* Subtitle */
+.col-1 span {
+  font-family: 'Russo One', sans-serif;
+  font-size: 1.2rem;
+  letter-spacing: 1.5px;
+  color: #ffb6ff;
+  text-transform: uppercase;
+  margin-bottom: 40px;
+}
+
+/* Nút ở giữa */
+.button-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* Nút neon hip-hop */
+.button-group .btn {
+  width: 180px;
+  padding: 15px 0;
+  font-size: 1.2rem;
+  font-family: 'Russo One', sans-serif;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #ff00ff, #FFD700);
+  box-shadow: 0 0 20px #ff00ff, 0 0 40px #FFD700;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.button-group .btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #ff00ff, 0 0 50px #FFD700, 0 0 70px #00ffff;
+}
+
+/* Nút phụ */
+.btn-secondary {
+  background: linear-gradient(90deg, #00ffff, #FFD700);
+}
+
+/* Nút guest */
+.btn-guest {
+  background: linear-gradient(90deg, #800080, #ff00ff);
+}
+
+/* Ảnh bên phải */
+.col-2 {
+  flex: 1;
+  display: flex;
+}
+
+.col-2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.8) saturate(1.2);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .register {
+    flex-direction: column;
+  }
+  .col-2 {
+    height: 250px;
+    width: 100%;
+  }
+  .col-1 h2 {
+    font-size: 2.8rem;
+  }
+  .button-group .btn {
+    width: 150px;
+  }
+}

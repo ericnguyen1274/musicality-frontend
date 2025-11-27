@@ -1,0 +1,27 @@
+.notes-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.note {
+  position: absolute;
+  top: -50px;
+  font-size: 24px;
+  animation: fall linear infinite;
+  color: hsl(calc(360 * var(--i) / 30), 80%, 60%);
+  animation-duration: calc(3s + (var(--i) * 0.2s));
+  left: calc(100% * var(--i) / 30);
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
